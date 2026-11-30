@@ -32,6 +32,8 @@ systemctl status cups
 lpstat -p 
 ```
 
+For instructions on adding a printer shared by Windows or Samba, see [Add a Samba printer](docs/SAMBA.md).
+
 
 
 - The CUPS UNIX domain socket location (usually `/run/cups/cups.sock` or `/var/run/cups/cups.sock`).
